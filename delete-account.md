@@ -1,66 +1,63 @@
-# Suppression de compte — Anonymizer / Document Redactor
+# Velkira : Supprimer votre compte / Delete your account
 
-Dernière mise à jour : 2026-01-22
+[Français](#français) · [English](#english)
 
-## 🇫🇷 Comment supprimer votre compte
+## Français
 
-Vous pouvez demander la suppression de votre compte ainsi que des données associées en envoyant un e-mail à l’adresse suivante :
+_Dernière mise à jour : 27 décembre 2026._
 
-**nhaundar_dev@outlook.com**  
-Objet recommandé : *Suppression de compte*
+### Depuis l’application
 
-Veuillez préciser l’adresse e-mail utilisée dans l’application, afin que nous puissions identifier et supprimer le compte correctement.
+1. Ouvrez Velkira et connectez-vous.
+2. Allez dans Paramètres, puis touchez « Supprimer mon compte ».
+3. Confirmez avec votre mot de passe ou votre compte Google.
 
-### Données supprimées
-Lors de la suppression, les éléments suivants sont supprimés :
+La suppression est immédiate et définitive.
 
-- Compte Firebase Authentication (adresse e-mail, identifiant)
-- Paramètres utilisateur (langue, niveau de confidentialité)
-- Historique d’utilisation (prompts, fichiers anonymisés et statistiques locales associées)
+### Sans l’application
 
-### Données conservées
-Aucune donnée personnelle n’est conservée après suppression du compte.
+Écrivez à nhaundar_dev@outlook.com depuis l’adresse e-mail du compte, avec l’objet « Suppression de compte Velkira ». Le compte est supprimé sous 30 jours au plus.
 
-### Délai de suppression
-Le traitement est réalisé dans un délai de **0 à 30 jours** maximum après réception de la demande.
+### Ce qui est supprimé
 
-### Conditions
-La suppression du compte est définitive et irréversible.  
-Vous pouvez créer un nouveau compte à tout moment.
+- Votre compte : adresse e-mail et, avec la connexion Google, nom et photo.
+- La date de création du compte, le pays d’inscription et vos préférences.
+- La liste de vos anonymisations (date, type, langue, niveau). Elle n’a jamais contenu vos textes ni vos fichiers.
 
----
+Google peut mettre jusqu’à 180 jours pour retirer ces données de ses sauvegardes.
 
-## Account Deletion Instructions
+### Ce qui reste
 
-You may request deletion of your account and all associated data by sending an email to:
-
-**nhaundar_dev@outlook.com**  
-Recommended subject: *Account Deletion Request*
-
-Please include the email address used in the app so we can properly identify your account.
-
-### Data Deleted
-Once the deletion request is processed, the following data will be permanently erased:
-
-- Firebase Authentication account (email, identifier)
-- User settings (language, confidentiality level)
-- Usage history (prompts, anonymization logs and local statistics)
-
-### Data Retained
-No personal data is retained after the deletion is completed.
-
-### Processing Time
-Deletion requests are processed within **0 to 30 days** after receipt.
-
-### Conditions
-Account deletion is permanent and irreversible.  
-You may create a new account at any time.
+- Une ligne anonyme, gardée 25 mois au plus : le mois de création et de suppression du compte, le pays et le nombre d’anonymisations. Rien ne la relie à vous.
+- Les fichiers enregistrés sur votre téléphone, qui sont à vous. Désinstaller Velkira efface les copies chiffrées gardées dans l’application, mais pas les fichiers de vos Téléchargements.
 
 ---
 
-## Contact
+## English
 
-Pour toute question ou demande supplémentaire :  
-/ For any additional request:
+_Last updated: 27 December 2026._
 
-**nhaundar_dev@outlook.com**
+### From the app
+
+1. Open Velkira and sign in.
+2. Go to Settings, then tap “Delete my account”.
+3. Confirm with your password or your Google account.
+
+Deletion is immediate and permanent.
+
+### Without the app
+
+Write to nhaundar_dev@outlook.com from the email address of the account, with the subject “Velkira account deletion”. The account is deleted within 30 days at most.
+
+### What is deleted
+
+- Your account: email address and, with Google sign-in, name and photo.
+- The date the account was created, the country of sign-up and your preferences.
+- The list of your anonymizations (date, type, language, level). It never contained your texts or your files.
+
+Google may take up to 180 days to remove this data from its backups.
+
+### What remains
+
+- One anonymous line, kept for 25 months at most: the month the account was created and deleted, the country and the number of anonymizations. Nothing links it to you.
+- The files saved on your phone, which are yours. Uninstalling Velkira erases the encrypted copies kept in the app, but not the files in your Downloads.

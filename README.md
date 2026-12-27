@@ -1,66 +1,53 @@
-# Anonymizer (Working Title)
+# Velkira
 
-Anonymizer is a privacy-first mobile application for local text and document anonymization.  
-All processing is performed locally on the user's device. No external servers, no tracking, no analytics.
+[Français](#français) · [English](#english)
 
-This repository contains public documentation related to the application, including legal material and user account procedures.
+## Français
 
----
+Velkira est une application Android qui anonymise vos textes et vos documents (PDF, Word, Excel, PowerPoint, images…). Elle repère les données sensibles et les supprime du résultat, directement sur votre téléphone.
 
-## Privacy and Data Handling
+### L’essentiel
 
-- The application does not upload or transmit documents or text to external servers.
-- Sensitive data is processed locally and remains on the device.
-- Authentication uses Firebase (Email/Password and Google Sign-In).
-- User data (email and preferences) may be stored to support application functionality.
+- Le contenu de vos textes et de vos fichiers n’est jamais envoyé.
+- Velkira fonctionne sans compte et sans connexion Internet.
+- Si vous créez un compte, nous gardons votre adresse e-mail, vos préférences et le nombre de vos anonymisations, sans leur contenu.
+- Des statistiques d’utilisation anonymes sont envoyées automatiquement. Elles ne permettent pas de vous reconnaître.
+- Aucune publicité, aucune vente de données.
 
-For full details, see:  
-`privacy-policy.md`
+### Les documents
 
----
+- [Politique de confidentialité](privacy-policy.md#français)
+- [Conditions d’utilisation](terms-of-use.md#français)
+- [Supprimer votre compte](delete-account.md#français)
 
-## Account Deletion Procedure
+La politique et les conditions sont les mêmes que dans l’application (Paramètres).
 
-Users can delete their account at any time.
+### Contact
 
-To delete an account from the application:
-
-1. Open the app
-2. Navigate to: Settings → Account → Delete Account
-3. Confirm the deletion request
-
-Alternatively, users may request deletion via the contact email listed in the Delete account file.
-
-Deletion is permanent and removes all associated account data from our systems.
-
-For full instructions, see:  
-`delete-account.md`
+nhaundar_dev@outlook.com
 
 ---
 
-## Technical Notes
+## English
 
-- Platform: Android
-- Language: Kotlin + Jetpack Compose
-- Processing: 100% on-device
-- No third-party analytics
-- Email verification required for account access
+Velkira is an Android app that anonymizes your texts and documents (PDF, Word, Excel, PowerPoint, pictures…). It finds the sensitive data and removes it from the result, directly on your phone.
 
----
+### The essentials
 
-## Roadmap (Public Summary)
+- The content of your texts and files is never sent.
+- Velkira works without an account and without an internet connection.
+- If you create an account, we keep your email address, your preferences and the number of your anonymizations, without their content.
+- Anonymous usage statistics are sent automatically. They cannot be used to recognize you.
+- No advertising, no sale of data.
 
-Planned improvements (non-exhaustive):
+### The documents
 
-- Extended file anonymization support (PDF, DOCX, XLSX, PPTX)
-- Multi-language interface
-- Local history and export options
-- Additional documentation for developers
+- [Privacy policy](privacy-policy.md#english)
+- [Terms of use](terms-of-use.md#english)
+- [Delete your account](delete-account.md#english)
 
-More information will be added when available.
+The policy and the terms are the same as in the app (Settings).
 
----
+### Contact
 
-## Contact
-
-For privacy-related inquiries or account deletion requests, please refer to the contact information in `PRIVACY_POLICY.md`.
+nhaundar_dev@outlook.com
