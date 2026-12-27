@@ -11,7 +11,7 @@ Velkira anonymise vos textes et vos fichiers directement sur votre téléphone. 
 ### 1. Ce qui reste sur votre téléphone
 
 - Vos textes, vos fichiers, les résultats et vos mots personnalisés. Ils ne quittent le téléphone que si vous les partagez vous-même.
-- Les valeurs masquées dans vos 50 derniers textes ou fichiers, chiffrées, pour pouvoir les remettre plus tard. Vous pouvez les effacer ou refuser de les garder (Remettre les vraies valeurs).
+- Les valeurs masquées dans vos 50 derniers textes et dans vos 50 derniers fichiers, chiffrées, pour pouvoir les remettre plus tard. Vous pouvez les effacer ou refuser de les garder (Remettre les vraies valeurs).
 - Une copie chiffrée de vos 50 derniers fichiers enregistrés. Vous pouvez supprimer chaque copie (Fichier, Mes copies anonymisées).
 - Les fichiers temporaires d’un scan ou d’un partage, effacés après environ une heure.
 - Le repérage des visages dans une image, qui ne reconnaît personne et ne garde rien.
@@ -88,7 +88,7 @@ Velkira anonymizes your texts and files directly on your phone. Their content is
 ### 1. What stays on your phone
 
 - Your texts, your files, the results and your custom words. They only leave the phone if you share them yourself.
-- The values hidden in your last 50 texts or files, encrypted, so that you can put them back later. You can erase them or refuse to keep them (Put the real values back).
+- The values hidden in your last 50 texts and in your last 50 files, encrypted, so that you can put them back later. You can erase them or refuse to keep them (Put the real values back).
 - An encrypted copy of your last 50 saved files. You can delete each copy (File, My anonymized copies).
 - The temporary files of a scan or a share, erased after about an hour.
 - The search for faces in a picture, which recognizes no one and keeps nothing.
