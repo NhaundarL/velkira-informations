@@ -28,7 +28,7 @@ Google peut mettre jusqu’à 180 jours pour retirer ces données de ses sauvega
 
 ### Ce qui reste
 
-- Une ligne anonyme, gardée 25 mois au plus : le mois de création et de suppression du compte, le pays et le nombre d’anonymisations. Rien ne la relie à vous.
+- Une ligne anonyme : le mois de création et de suppression du compte, le pays et le nombre d’anonymisations. Rien ne la relie à vous.
 - Les fichiers enregistrés sur votre téléphone, qui sont à vous. Désinstaller Velkira efface les copies chiffrées gardées dans l’application, mais pas les fichiers de vos Téléchargements.
 
 ---
@@ -59,5 +59,5 @@ Google may take up to 180 days to remove this data from its backups.
 
 ### What remains
 
-- One anonymous line, kept for 25 months at most: the month the account was created and deleted, the country and the number of anonymizations. Nothing links it to you.
+- One anonymous line: the month the account was created and deleted, the country and the number of anonymizations. Nothing links it to you.
 - The files saved on your phone, which are yours. Uninstalling Velkira erases the encrypted copies kept in the app, but not the files in your Downloads.
