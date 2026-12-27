@@ -59,7 +59,7 @@ Nous ne partageons vos données avec personne d’autre.
 - Les échanges par Internet sont chiffrés (HTTPS). Depuis l’application, chaque compte n’a accès qu’à ses propres données.
 - Les données du compte sont gardées tant qu’il existe. Si vous le supprimez (Paramètres, Supprimer mon compte), elles sont effacées. Google peut mettre jusqu’à 180 jours pour les retirer de ses sauvegardes.
 - Il reste alors une ligne anonyme : le mois de création et de suppression, le pays et le nombre d’anonymisations, sans rien qui la relie à vous.
-- Cette ligne et les statistiques anonymes sont gardées 25 mois au plus.
+- Cette ligne et les statistiques anonymes, qui ne concernent personne en particulier, sont gardées pour suivre l’usage de Velkira au fil du temps.
 
 ### 7. Vos droits
 
@@ -136,7 +136,7 @@ We share your data with no one else.
 - Exchanges over the internet are encrypted (HTTPS). From the app, each account can only access its own data.
 - Account data is kept as long as the account exists. If you delete it (Settings, Delete my account), the data is erased. Google may take up to 180 days to remove it from its backups.
 - One anonymous line then remains: the month of creation and deletion, the country and the number of anonymizations, with nothing that links it to you.
-- This line and the anonymous statistics are kept for 25 months at most.
+- This line and the anonymous statistics, which concern no one in particular, are kept to follow the use of Velkira over time.
 
 ### 7. Your rights
 
